@@ -1,5 +1,7 @@
 {
 	"pluginList": [
+		[ "fpp-sled-mailbox", "https://raw.githubusercontent.com/focusedonsound/fpp-sled-mailbox/refs/heads/main/pluginInfo.json" ],
+		[ "fpp-hdmi-cec", "https://raw.githubusercontent.com/focusedonsound/fpp-hdmi-cec/refs/heads/main/pluginInfo.json" ],
 		[ "fpp-AnnouncementAssistant", "https://raw.githubusercontent.com/focusedonsound/fpp-AnnouncementAssistant/refs/heads/main/pluginInfo.json" ],
 		[ "fpp-BigButtons", "https://raw.githubusercontent.com/FalconChristmas/fpp-BigButtons/master/pluginInfo.json" ],
 		[ "fpp-vastfmt", "https://raw.githubusercontent.com/FalconChristmas/fpp-vastfmt/master/pluginInfo.json" ],
